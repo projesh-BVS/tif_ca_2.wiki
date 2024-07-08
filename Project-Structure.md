@@ -91,7 +91,7 @@ The project structure follows *NextJS 13* conventions.
 </details>
 
 <details>
-<summary><h3><a href="../utils">Utils</a> <code>directory</code></summary>
+<summary><h3><a href="../wiki/utils">Utils</a> <code>directory</code></summary>
 
 - helpers.js
 </details>
