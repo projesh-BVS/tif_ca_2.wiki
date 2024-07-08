@@ -1,0 +1,1 @@
+The project structure follow *NextJS 13* conventions.
