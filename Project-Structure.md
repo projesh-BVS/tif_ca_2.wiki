@@ -93,6 +93,7 @@ The project structure follows *NextJS 13* conventions.
 <details>
 <summary><h3><a href="../wiki/utils">Utils</a> <code>directory</code></summary>
 
-- helpers.js
+- *[[productInfoUtils.js]]* `file`
+- *[[wishlistUtils.js]]* `file`
 </details>
 
