@@ -14,3 +14,4 @@
   - [[wishlistUtils.js]]
 
 * [[jsconfig.json]]
+* [[next.config.js]]
