@@ -12,3 +12,5 @@
 - [Utils Directory](../wiki/Utils)
   - [[productInfoUtils.js]]
   - [[wishlistUtils.js]]
+
+- [[jsconfig.json]]
