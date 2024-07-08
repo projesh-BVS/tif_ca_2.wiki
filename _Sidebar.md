@@ -9,6 +9,6 @@
 * [Libs Directory](../wiki/Libs)
   * [[fetcher.js]]
 
-* [Utils Directory](../wiki/Utils)
+- [Utils Directory](../wiki/Utils)
   - [[productInfoUtils.js]]
   - [[wishlistUtils.js]]
