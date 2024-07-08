@@ -1,1 +1,1 @@
-The project structure follow *NextJS 13* conventions.
+The project structure follows *NextJS 13* conventions.
