@@ -5,7 +5,8 @@ The `productInfoUtils.js` file provides utility functions for handling product i
 
 ## Functions
 
-### getFormattedPrice
+<details>
+<summary><h3>getFormattedPrice</h3></summary>
 
 **Purpose:**  
 Formats a price amount into a localized currency string.
@@ -24,3 +25,5 @@ import { getFormattedPrice } from './productInfoUtils';
 const price = 1234.56;
 const formattedPrice = getFormattedPrice('USD', price);
 console.log(formattedPrice); // Output: $1,234.56
+```
+</details>
