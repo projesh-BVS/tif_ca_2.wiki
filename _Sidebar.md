@@ -15,5 +15,7 @@
 
 * [[jsconfig.json]]
 * [[next.config.js]]
+* [[package.json]]
+* [[package-lock.json]]
 * [[postcss.config.js]]
 * [[tailwind.config.js]]
