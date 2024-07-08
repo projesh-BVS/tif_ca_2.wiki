@@ -1,6 +1,7 @@
 The project structure follows *NextJS 13* conventions.
 
-## app `directory`
+<details>
+<summary><h3>app <code>directory</code></h3></summary>
 
 - *favicon.ico* `file`
 - *globals.css* `file`
@@ -12,8 +13,10 @@ The project structure follows *NextJS 13* conventions.
 - **view** `directory`
   - ***[productID]*** `slug`
     - *page.js* `file`
+</details>
 
-## components `directory`
+<details>
+<summary><h3>components <code>directory</code></h3></summary>
 
 - **CategorySlider** `directory`
   - *CategorySlider.jsx* `file`
@@ -68,18 +71,28 @@ The project structure follows *NextJS 13* conventions.
   - *ProductGrid.jsx* `file`
   - **SubComps** `directory`
     - *PG_Card.jsx* `file`
+</details>
 
-## hooks
-- useAllProducts.js
-- useBrand.js
-- useCompany.js
-- useOwner.js
-- usePlugin.js
-- useProduct.js
+<details>
+<summary><h3>hooks <code>directory</code></h3></summary>
 
-## libs
+- *useAllProducts.js* `file`
+- *useBrand.js* `file`
+- *useCompany.js* `file`
+- *useOwner.js* `file`
+- *usePlugin.js* `file`
+- *useProduct.js* `file`
+</details>
+
+<details>
+<summary><h3>libs</h3> <code>directory</code></h3></summary>
+
 - fetcher.js
+</details>
 
-## utils
+<details>
+<summary><h3><a href="../utils">Utils</a> <code>directory</code></summary>
+
 - helpers.js
+</details>
 
