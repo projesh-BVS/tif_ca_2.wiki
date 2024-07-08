@@ -13,4 +13,4 @@
   - [[productInfoUtils.js]]
   - [[wishlistUtils.js]]
 
-- [[jsconfig.json]]
+* [[jsconfig.json]]
