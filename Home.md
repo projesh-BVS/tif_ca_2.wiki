@@ -6,7 +6,5 @@
 
 This is a technical documentation for developers working with this project. It outlines the technology stack used, project hierarchy, and code documentation for all pages and components in the project
 
-[[Technology Stack]]
-
 
 
