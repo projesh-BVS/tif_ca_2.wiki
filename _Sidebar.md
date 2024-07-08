@@ -2,3 +2,4 @@
 
 * [[Home]]
 * [[Technology Stack]]
+* [[Project Structure]]
