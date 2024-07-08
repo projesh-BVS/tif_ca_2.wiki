@@ -97,3 +97,4 @@ The project structure follows *NextJS 13* conventions.
 - *[[wishlistUtils.js]]* `file`
 </details>
 
+- ### *[[jsconfig.json]]* `file`
