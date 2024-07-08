@@ -98,3 +98,4 @@ The project structure follows *NextJS 13* conventions.
 </details>
 
 - ### *[[jsconfig.json]]* `file`
+- ### *[[next.config.js]]* `file`
