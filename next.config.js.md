@@ -1,4 +1,4 @@
-[Go Back to Project Structure](./wiki/Project-Structure)
+[Back to Project Structure](./wiki/Project-Structure)
 
 ## Overview
 The `next.config.js` file is a configuration file for Next.js, the React framework being used in this web application. This configuration file allows you to customize various aspects of your Next.js application, such as image optimization and external image loading.
