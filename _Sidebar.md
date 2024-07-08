@@ -6,5 +6,5 @@
 
 ## Utilities
 
-* [Utils Directory](../Utils)
+* [Utils Directory](../wiki/Utils)
   * [[productInfoUtils.js]]
