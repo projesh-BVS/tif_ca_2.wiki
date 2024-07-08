@@ -1,11 +1,10 @@
 # Table Of Content
 
-<details>
-<summary><h2>Project Details</h2></summary>
- - [[Home]]
- - [[Technology Stack]]
- - [[Project Structure]]
-</details>
+## Project Details
+
+* [[Home]]
+* [[Technology Stack]]
+* [[Project Structure]]
 
 ## Utilities
 
