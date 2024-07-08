@@ -1,0 +1,1 @@
+This section outlines the technology stack used to create TIF Consumer App.
