@@ -10,5 +10,5 @@
   * [[fetcher.js]]
 
 * [Utils Directory](../wiki/Utils)
-  * [[productInfoUtils.js]]
-  * [[wishlistUtils.js]]
+  - [[productInfoUtils.js]]
+  - [[wishlistUtils.js]]
