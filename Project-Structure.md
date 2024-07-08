@@ -99,3 +99,5 @@ The project structure follows *NextJS 13* conventions.
 
 - ### *[[jsconfig.json]]* `file`
 - ### *[[next.config.js]]* `file`
+- ### *[[postcss.config.js]]* `file`
+- ### *[[tailwind.config.js]]* `file`
