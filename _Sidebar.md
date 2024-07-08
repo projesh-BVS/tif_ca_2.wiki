@@ -5,7 +5,10 @@
 * [[Technology Stack]]
 * [[Project Structure]]
 
-## Utilities
+## Technical Documentation
+* [Libs Directory](../wiki/Libs)
+  * [[fetcher.js]]
+
 * [Utils Directory](../wiki/Utils)
   * [[productInfoUtils.js]]
   * [[wishlistUtils.js]]
