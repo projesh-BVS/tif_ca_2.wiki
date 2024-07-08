@@ -1,3 +1,5 @@
+[Back to Utils Directory](../wiki/Utils)
+
 ## Overview
 The `wishlistUtils.js` file provides utility functions for managing a user's wishlist. This includes functions to check if a product is in the wishlist, add or remove products, and load or save the wishlist from local storage.
 
