@@ -1,5 +1,3 @@
-# fetcher.js Documentation
-
 ## Overview
 The `fetcher.js` file provides utility functions for fetching data from various endpoints related to owners, companies, products, and plugins. These functions use asynchronous fetch calls to retrieve data from specified APIs.
 
