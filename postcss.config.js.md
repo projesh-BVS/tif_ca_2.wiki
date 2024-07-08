@@ -1,4 +1,4 @@
-[Go Back to Project Structure](./wiki/Project-Structure)
+[Back to Project Structure](../wiki/Project-Structure)
 
 ## Overview
 The `postcss.config.js` file is used to configure PostCSS, a tool for transforming CSS with JavaScript plugins. This configuration file specifies the plugins to be used by PostCSS, enabling additional functionality such as Tailwind CSS and Autoprefixer.
