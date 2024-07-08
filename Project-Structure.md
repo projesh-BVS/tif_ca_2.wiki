@@ -85,13 +85,13 @@ The project structure follows *NextJS 13* conventions.
 </details>
 
 <details>
-<summary><h3>libs</h3> <code>directory</code></h3></summary>
+<summary><h3><a href="../wiki/libs">Libs</a> <code>directory</code></h3></summary>
 
-- fetcher.js
+- *[[fetcher.js]]* `file`
 </details>
 
 <details>
-<summary><h3><a href="../wiki/utils">Utils</a> <code>directory</code></summary>
+<summary><h3><a href="../wiki/utils">Utils</a> <code>directory</code></h3></summary>
 
 - *[[productInfoUtils.js]]* `file`
 - *[[wishlistUtils.js]]* `file`
