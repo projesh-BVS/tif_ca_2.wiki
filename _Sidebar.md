@@ -15,3 +15,5 @@
 
 * [[jsconfig.json]]
 * [[next.config.js]]
+* [[postcss.config.js]]
+* [[tailwind.config.js]]
