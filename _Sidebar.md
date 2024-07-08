@@ -1,5 +1,6 @@
 # Table Of Content
 
+## Project Details
 * [[Home]]
 * [[Technology Stack]]
 * [[Project Structure]]
