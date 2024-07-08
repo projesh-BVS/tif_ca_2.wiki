@@ -5,7 +5,8 @@ The `wishlistUtils.js` file provides utility functions for managing a user's wis
 
 ## Functions
 
-### DoesWishlistContain
+<details>
+<summary><h3>DoesWishlistContain</h3></summary>
 
 **Purpose:**  
 Checks if a given product is in the wishlist for a specified company.
@@ -25,8 +26,10 @@ const isInWishlist = DoesWishlistContain('product123', 'company456');
 console.log(isInWishlist); // Output: true or false
 ```
 ***
+</details>
 
-### AddToWishlist
+<details>
+<summary><h3>AddToWishlist</h3></summary>
 
 **Purpose:**  
 Adds a given product to the wishlist for a specified company.
@@ -48,8 +51,10 @@ AddToWishlist('product123', 'companyABC', () => {
 });
 ```
 ***
+</details>
 
-### LoadWishlist
+<details>
+<summary><h3>LoadWishlist</h3></summary>
 
 **Purpose:**  
 Loads the wishlist for a specified company from local storage.
@@ -68,8 +73,10 @@ const wishlist = LoadWishlist('companyABC');
 console.log(wishlist); // Output: Array of product IDs or null
 ```
 ***
+</details>
 
-### SaveWishlist
+<details>
+<summary><h3>SaveWishlist</h3></summary>
 
 **Purpose:**  
 Saves the updated wishlist for a specified company to local storage.
@@ -84,3 +91,4 @@ None.
 
 **Example Usage:**<br>
 None. This is a helper function intended to be used by the *AddToWishlist* function.
+</details>
