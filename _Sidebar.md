@@ -2,9 +2,9 @@
 
 <details>
 <summary><h2>Project Details</h2></summary>
-* [[Home]]
-* [[Technology Stack]]
-* [[Project Structure]]
+ * [[Home]]
+ * [[Technology Stack]]
+ * [[Project Structure]]
 </details>
 
 ## Utilities
