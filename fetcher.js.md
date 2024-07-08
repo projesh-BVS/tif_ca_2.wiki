@@ -5,25 +5,44 @@ The `fetcher.js` file provides utility functions for fetching data from various 
 
 ## Endpoints
 
-### owner_baseURL
+<details>
+<summary><h3>owner_baseURL</h3></summary>
+
 - **URL:** `https://0zwhtezm4f.execute-api.ap-south-1.amazonaws.com/TryItFirst/owner_companies?ownerID=`
 - **Description:** Base URL for fetching owner data.
+***
+</details>
 
-### company_baseURL
+<details>
+<summary><h3>company_baseURL</h3></summary>
+
 - **URL:** `https://0zwhtezm4f.execute-api.ap-south-1.amazonaws.com/TryItFirst/company?companyID=`
 - **Description:** Base URL for fetching company data.
+***
+</details>
 
-### product_baseURL
+<details>
+<summary><h3>product_baseURL</h3></summary>
+
 - **URL:** `https://0zwhtezm4f.execute-api.ap-south-1.amazonaws.com/TryItFirst/product?productID=`
 - **Description:** Base URL for fetching product data.
+***
+</details>
 
-### plugin_baseURL
+<details>
+<summary><h3>plugin_baseURL</h3></summary>
+
 - **URL:** `https://0zwhtezm4f.execute-api.ap-south-1.amazonaws.com/TryItFirst/product/sku`
 - **Description:** Base URL for fetching plugin data.
+***
+</details>
+
+<br>
 
 ## Functions
 
-### fetcher_Owner
+<details>
+<summary><h3>fetcher_Owner</h3></summary>
 
 **Purpose:**  
 Fetches data for a specified owner based on the owner ID.
@@ -42,8 +61,10 @@ const ownerData = await fetcher_Owner('owner123');
 console.log(ownerData);
 ```
 ***
+</details>
 
-### fetcher_Company
+<details>
+<summary><h3>fetcher_Company</h3></summary>
 
 **Purpose:**  
 Fetches data for a specified company based on the company ID.
@@ -62,8 +83,10 @@ const companyData = await fetcher_Company('companyABC');
 console.log(companyData);
 ```
 ***
+</details>
 
-### fetcher_AllCompanies
+<details>
+<summary><h3>fetcher_AllCompanies</h3></summary>
 
 **Purpose:**  
 Fetches data for all specified companies based on a list of company IDs.
@@ -83,8 +106,10 @@ const allCompaniesData = await fetcher_AllCompanies(companyList);
 console.log(allCompaniesData);
 ```
 ***
+</details>
 
-### fetcher_Product
+<details>
+<summary><h3>fetcher_Product</h3></summary>
 
 **Purpose:**  
 Fetches data for a specified product based on the product ID.
@@ -103,8 +128,10 @@ const productData = await fetcher_Product('productXYZ');
 console.log(productData);
 ```
 ***
+</details>
 
-### fetcher_Plugin
+<details>
+<summary><h3>fetcher_Plugin</h3></summary>
 
 **Purpose:**  
 Fetches product data based on the product SKU and company ID.
@@ -123,3 +150,4 @@ const apiData = ['sku123', 'companyABC'];
 const pluginData = await fetcher_Plugin(apiData);
 console.log(pluginData);
 ```
+</details>
