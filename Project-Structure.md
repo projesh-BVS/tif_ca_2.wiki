@@ -13,25 +13,26 @@ The project structure follows *NextJS 13* conventions.
 - **view** `directory`
   - ***[productID]*** `slug`
     - *page.js* `file`
+***
 </details>
 
 <details>
 <summary><h3>components <code>directory</code></h3></summary>
 
-- **CategorySlider** `directory`
-  - *CategorySlider.jsx* `file`
-  - **SubComps** `directory`
-    - *CS_Card.jsx* `file`
+* **CategorySlider** `directory`
+  * *CategorySlider.jsx* `file`
+  * **SubComps** `directory`
+    * *CS_Card.jsx* `file`
 
 
 - **Common** `directory`
   - *LoadingIndicator.jsx* `file`
 
 
-- **ModalAbout** `directory`
-  - *ModalAbout.jsx* `file`
-  - **SubComps** `directory`
-    - *ModalAboutContent.jsx* `file`
+* **ModalAbout** `directory`
+  * *ModalAbout.jsx* `file`
+  * **SubComps** `directory`
+    * *ModalAboutContent.jsx* `file`
 
 
 - **ModalFilters** `directory`
@@ -42,21 +43,21 @@ The project structure follows *NextJS 13* conventions.
     - *ModalFiltersContent.jsx* `file`
 
 
-- **ModalWishlist** `directory`
-  - *ModalWishlist.jsx* `file`
-  - **SubComps** `directory`
-    - *ModalWishlistContent.jsx* `file`
-    - *WishlistItemCard.jsx* `file`
+* **ModalWishlist** `directory`
+  * *ModalWishlist.jsx* `file`
+  * **SubComps** `directory`
+    * *ModalWishlistContent.jsx* `file`
+    * *WishlistItemCard.jsx* `file`
 
 
 - **PageHeader** `directory`
   - *PageHeader.jsx* `file`
 
 
-- **PrimaryNav** `directory`
-  - *PrimaryNav.jsx* `file`
-  - **SubComps** `directory`
-    - *PN_SearchBar.jsx* `file`
+* **PrimaryNav** `directory`
+  * *PrimaryNav.jsx* `file`
+  * **SubComps** `directory`
+    * *PN_SearchBar.jsx* `file`
 
 - **ProductView** `directory`
   - **ProductViewInfoCard** `directory`
@@ -67,10 +68,11 @@ The project structure follows *NextJS 13* conventions.
     - *ProductViewNavBar.jsx* `file`
 
 
-- **ProductGrid** `directory`
-  - *ProductGrid.jsx* `file`
-  - **SubComps** `directory`
-    - *PG_Card.jsx* `file`
+* **ProductGrid** `directory`
+  * *ProductGrid.jsx* `file`
+  * **SubComps** `directory`
+    * *PG_Card.jsx* `file`
+***
 </details>
 
 <details>
@@ -82,12 +84,14 @@ The project structure follows *NextJS 13* conventions.
 - *useOwner.js* `file`
 - *usePlugin.js* `file`
 - *useProduct.js* `file`
+***
 </details>
 
 <details>
 <summary><h3><a href="../wiki/libs">Libs</a> <code>directory</code></h3></summary>
 
 - *[[fetcher.js]]* `file`
+***
 </details>
 
 <details>
@@ -95,6 +99,7 @@ The project structure follows *NextJS 13* conventions.
 
 - *[[productInfoUtils.js]]* `file`
 - *[[wishlistUtils.js]]* `file`
+***
 </details>
 
 - ### *[[jsconfig.json]]* `file`
