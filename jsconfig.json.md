@@ -1,4 +1,4 @@
-[Go Back to Project Structure](./wiki/Project-Structure)
+[Back to Project Structure](./wiki/Project-Structure)
 
 ## Overview
 The `jsconfig.json` file is used to configure JavaScript projects by providing compiler options, such as module resolution and paths. This configuration file is especially useful for projects using modern JavaScript frameworks and libraries that support module aliasing.
