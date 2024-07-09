@@ -1,5 +1,5 @@
 ## Overview
-The `package.json` file is a crucial component of a Node.js project. It contains metadata about the project, including its dependencies, scripts, and other configuration details. This file is essential for managing the project's dependencies and defining the scripts to run various tasks.
+The `package.json` file contains metadata about the project, including its dependencies, scripts, and other configuration details. This file is essential for managing the project's dependencies and defining the scripts to run various tasks.
 
 ## Metadata
 
