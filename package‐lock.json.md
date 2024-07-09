@@ -1,7 +1,7 @@
 [Back to Project Structure](../wiki/Project-Structure)
 
 ## Overview
-The `package-lock.json` file is automatically generated for any operations where npm modifies the `node_modules` directory or `package.json`. It ensures that the exact version of every package used in the project is documented, which helps in creating a repeatable and stable build environment. Please note, this file should not be manually edited unless it is absolutely necessary.
+The `package-lock.json` file is automatically generated for any operations where npm modifies the `node_modules` directory or `package.json`. It ensures that the exact version of every package used in the project is documented, which helps in creating a repeatable and stable build environment.
 
 ## Metadata
 
