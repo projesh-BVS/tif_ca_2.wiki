@@ -105,6 +105,6 @@ The project structure follows *NextJS 13* conventions.
 - ### *[[jsconfig.json]]* `file`
 - ### *[[next.config.js]]* `file`
 - ### *[[package.json]]* `file`
-- ### *[[package-lock.json]]* `file`
+- ### *[[package‐lock.json]]* `file`
 - ### *[[postcss.config.js]]* `file`
 - ### *[[tailwind.config.js]]* `file`
