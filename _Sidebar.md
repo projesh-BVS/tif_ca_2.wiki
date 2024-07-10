@@ -7,7 +7,7 @@
 
 ## Technical Documentation
 - [Hooks Directory](../wiki/Hooks)
-  - [[useOwner.js]]
+  - [[`useOwner.js`]]
   - [[useCompany.js]]
   - [[useProduct.js]]
   - [[useAllProducts.js]]
