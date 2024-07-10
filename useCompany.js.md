@@ -1,7 +1,5 @@
 [Back to Hooks Directory](../wiki/Hooks)
 
-# useCompany.js Documentation
-
 ## Overview
 The `useCompany.js` file defines a custom React hook called `useCompany`. This hook is used to fetch and manage the state of company data from the backend API using the `swr` library for data fetching and caching.
 
