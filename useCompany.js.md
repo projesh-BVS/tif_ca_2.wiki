@@ -4,8 +4,8 @@
 The `useCompany.js` file defines a custom React hook called `useCompany`. This hook is used to fetch and manage the state of company data from the backend API using the `swr` library for data fetching and caching.
 
 ## Dependencies
-- **swr:** A React Hooks library for data fetching.
-- **fetcher_Company:** A function from the [`fetcher`](../wiki/fetcher.js) library used to fetch company data.
+- [**swr:**](https://swr.vercel.app/) A React Hooks library for data fetching.
+- [**fetcher_Company:**](../wiki/fetcher.js#fetcher_Company) A function from the `fetcher` library used to fetch company data.
 
 ## Hook: useCompany
 
