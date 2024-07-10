@@ -1,0 +1,43 @@
+[Back to Hooks Directory](../wiki/Hooks)
+
+# useCompany.js Documentation
+
+## Overview
+The `useCompany.js` file defines a custom React hook called `useCompany`. This hook is used to fetch and manage the state of company data from the backend API using the `swr` library for data fetching and caching.
+
+## Dependencies
+- **swr:** A React Hooks library for data fetching.
+- **fetcher_Company:** A function from the [`fetcher`](../wiki/fetcher.js) library used to fetch company data.
+
+## Hook: useCompany
+
+### Purpose
+The `useCompany` hook is designed to fetch company data based on a given company ID and manage the state of this data, including loading and error states.
+
+### Parameters
+- `id` (string): The ID of the company whose data is to be fetched.
+
+### Returns
+An object containing the following properties:
+- `company`: The fetched company data.
+- `isCompanyLoading`: A boolean indicating whether the data is currently being loaded.
+- `isCompanyError`: Any error that occurred while fetching the data.
+
+### Example Usage
+```javascript
+import useCompany from './useCompany';
+
+const CompanyComponent = ({ companyId }) => {
+  const { company, isCompanyLoading, isCompanyError } = useCompany(companyId);
+
+  if (isCompanyLoading) return <div>Loading...</div>;
+  if (isCompanyError) return <div>Error loading company data</div>;
+
+  return (
+    <div>
+      <h1>{company.company[0].companyName}</h1>
+      <p>{company.company[0].companyAddress}</p>
+    </div>
+  );
+};
+```
