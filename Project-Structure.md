@@ -76,13 +76,13 @@ The project structure follows *NextJS 13* conventions.
 </details>
 
 <details>
-<summary><h3><a href="../wiki/hooks">hooks</a> <code>directory</code></h3></summary>
+<summary><h3><a href="../wiki/hooks">Hooks</a> <code>directory</code></h3></summary>
 
-- *useOwner.js* `file`
-- *useCompany.js* `file`
-- *useProduct.js* `file`
-- *useAllProducts.js* `file`
-- *usePlugin.js* `file`
+- *[[useOwner.js]]* `file`
+- *[[useCompany.js]]* `file`
+- *[[useProduct.js]]* `file`
+- *[[useAllProducts.js]]* `file`
+- *[[usePlugin.js]]* `file`
 
 ***
 </details>
