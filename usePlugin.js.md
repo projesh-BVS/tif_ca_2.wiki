@@ -34,8 +34,8 @@ const ProductComponent = ({ sku, companyID }) => {
 
   return (
     <div>
-      <h1>{product.name}</h1>
-      <p>{product.description}</p>
+      <h1>{product.data.productName}</h1>
+      <p>{product.data.description}</p>
     </div>
   );
 };
