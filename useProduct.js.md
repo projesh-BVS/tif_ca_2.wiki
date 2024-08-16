@@ -1,7 +1,5 @@
 [Back to Hooks Directory](../wiki/Hooks)
 
-# useProduct.js Documentation
-
 ## Overview
 The `useProduct.js` file defines a custom React hook called `useProduct`. This hook is used to fetch and manage the state of product data from a remote API using the `swr` library for data fetching and caching.
 
