@@ -32,7 +32,7 @@ The `fetcher.js` file provides utility functions for fetching data from various 
 <details>
 <summary><h3>plugin_baseURL</h3></summary>
 
-- **URL:** `https://0zwhtezm4f.execute-api.ap-south-1.amazonaws.com/TryItFirst/product/sku`
+- **URL:** `https://0zwhtezm4f.execute-api.ap-south-1.amazonaws.com/TryItFirst/product/sku?=[ENTER SKU HERE]&companyID=[ENTER COMPANY ID HERE]`
 - **Description:** Base URL for fetching plugin data.
 ***
 </details>
