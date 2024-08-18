@@ -17,7 +17,7 @@ The project structure follows *NextJS 13* conventions.
 </details>
 
 <details>
-<summary><h3>components <code>directory</code></h3></summary>
+<summary><h3><a href="../wiki/components">Components</a> <code>directory</code></h3></summary>
 
 * **CategorySlider** `directory`
   * *CategorySlider.jsx* `file`
