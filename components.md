@@ -1,1 +1,1 @@
-This page contains components
+This directory contains sub directories & files for all the components being used in the project.
