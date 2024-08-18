@@ -7,7 +7,7 @@
 
 ## Technical Documentation
 * [Components Directory](../wiki/Components)
-  * Test
+  * [CategorySlider Component](../wiki/CategorySlider)
 
 - [Hooks Directory](../wiki/Hooks)
   - [[useOwner.js]]
