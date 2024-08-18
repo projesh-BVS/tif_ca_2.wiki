@@ -8,7 +8,9 @@
 ## Technical Documentation
 * [Components Directory](../wiki/Components)
   * [CategorySlider Component](../wiki/CategorySlider)
-    * [SubComps](../wiki/CategorySlider/SubComps)
+    * [SubComps](../wiki/CategorySliderSubComps)
+      * [[CS_Card.jsx]]
+    * [[CategorySlider.jsx]]
 
 - [Hooks Directory](../wiki/Hooks)
   - [[useOwner.js]]
