@@ -8,6 +8,7 @@
 ## Technical Documentation
 * [Components Directory](../wiki/Components)
   * [CategorySlider Component](../wiki/CategorySlider)
+    * [SubComps](../wiki/CategorySlider/SubComps)
 
 - [Hooks Directory](../wiki/Hooks)
   - [[useOwner.js]]
