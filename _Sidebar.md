@@ -6,6 +6,9 @@
 * [[Project Structure]]
 
 ## Technical Documentation
+* [Components Directory](../wiki/Components)
+  * Test
+
 - [Hooks Directory](../wiki/Hooks)
   - [[useOwner.js]]
   - [[useCompany.js]]
