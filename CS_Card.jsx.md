@@ -1,3 +1,5 @@
+[Back to Category Slider Component](../wiki/CategorySlider)
+
 ## Overview
 The `CS_Card.jsx` file defines a React functional component called `CS_Card`. This component is used to render a category card as a button, which can be clicked to trigger a callback function. The card visually indicates whether it is the currently active category and can be disabled based on the provided props.
 
