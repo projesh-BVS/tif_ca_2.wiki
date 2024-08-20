@@ -7,10 +7,38 @@
 
 ## Technical Documentation
 * [Components Directory](../wiki/Components)
+  * Common
+    * [[LoadingIndicator.jsx]]
   * [CategorySlider Component](../wiki/CategorySlider)
+    * [[CategorySlider.jsx]]
     * SubComps
       * [[CS_Card.jsx]]
-    * [[CategorySlider.jsx]]
+  * [ModalAbout Component](../wiki/ModalAbout)
+    * [[ModalAbout.jsx]]
+    * SubComps
+      [[ModalAboutContent.jsx]]
+  * [ModalFilters Component](../wiki/ModalFilters)
+    * [[ModalFilters.jsx]]
+    * SubComps
+      * [[FiltersOutletsRadioGroup.jsx]]
+      * [[FiltersPriceControls.jsx]]
+      * [[ModalFiltersContent.jsx]]
+  * [ModalWishlist Component](../wiki/ModalWishlist)
+    * [[ModalWishlist.jsx]]
+    * SubComps
+      * [[WishlistItemCard.jsx]]
+      * [[ModalWishlistContent.jsx]]
+  * [PrimaryNav Component](../wiki/PrimaryNav)
+    * [[PrimaryNav.jsx]]
+  * [ProductGrid Component](../wiki/ProductGrid)
+    * [[ProductGrid.jsx]]
+    * SubComps
+      * [[PG_Card.jsx]]
+  * [ProductView Components](../wiki/ProductView)
+    * [[ProductViewInfoCard.jsx]]
+    * [[ProductViewModelCard.jsx]]
+    * [[ProductViewNavBar.jsx]]
+
 
 - [Hooks Directory](../wiki/Hooks)
   - [[useOwner.js]]
