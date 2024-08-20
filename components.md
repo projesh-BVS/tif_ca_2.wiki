@@ -4,7 +4,7 @@ This directory contains sub directories & files for all the components being use
 
 ## Components (Directories)
 - [[CategorySlider]]
-- [[Common]]
+- [Common (LoadingIndicator.jsx)](../wiki/LoadingIndicator.jsx)
 - [[ModalAbout]]
 - [[ModalFilters]]
 - [[ModalWishlist]]
