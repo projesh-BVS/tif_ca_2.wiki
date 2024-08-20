@@ -3,6 +3,12 @@
 ## Overview
 The `ModalAbout.jsx` file defines a React functional component called `ModalAbout`. This component is used to display a modal dialog with information about a company. It leverages the Headless UI library for handling transitions and dialogs, and it includes a `ModalAboutContent` component to render the content of the modal.
 
+## Dependencies
+- **Headless UI:** A set of completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
+  - `Dialog`: Used to create the modal dialog.
+  - `Transition`: Used to handle the appearance and disappearance of the modal with smooth animations.
+- **ModalAboutContent:** A custom component that renders the content within the modal, taking in `companyInfo` and `callback_OnClose` as props.
+
 ## Component: ModalAbout
 
 ### Purpose
