@@ -4,8 +4,6 @@
 The `ModalAboutContent.jsx` file defines a React functional component called `ModalAboutContent`. This component is designed to display the content within a modal dialog, specifically an "About Us" section for a company. It includes company information such as the company name, logo, and address, and provides a button to close the modal.
 
 ## Dependencies
-The `ModalAboutContent.jsx` component relies on the following dependencies:
-
 - **React:** The primary library for building user interfaces in a declarative manner.
 - **Headless UI:** A set of completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
   - `Dialog`: Used to create the modal dialog.
