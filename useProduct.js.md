@@ -4,8 +4,8 @@
 The `useProduct.js` file defines a custom React hook called `useProduct`. This hook is used to fetch and manage the state of product data from a remote API using the `swr` library for data fetching and caching.
 
 ## Dependencies
-- **swr:** A React Hooks library for data fetching.
-- **fetcher_Product:** A function from the `fetcher` library used to fetch product data.
+- [**swr:**](https://swr.vercel.app/) A React Hooks library for data fetching.
+- [**fetcher_Product:**](../wiki/fetcher.js#fetcher_Product) A function from the `fetcher` library used to fetch product data.
 
 ## Hook: useProduct
 
