@@ -20,7 +20,7 @@
   * [ModalFilters Component](../wiki/ModalFilters)
     * [[ModalFilters.jsx]]
     * SubComps
-      * [[FiltersOutletsRadioGroup.jsx]]
+      * [[FilterOutletsRadioGroup.jsx]]
       * [[FiltersPriceControls.jsx]]
       * [[ModalFiltersContent.jsx]]
   * [ModalWishlist Component](../wiki/ModalWishlist)
