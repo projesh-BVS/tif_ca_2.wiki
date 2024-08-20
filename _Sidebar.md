@@ -21,7 +21,7 @@
     * [[ModalFilters.jsx]]
     * SubComps
       * [[FilterOutletsRadioGroup.jsx]]
-      * [[FiltersPriceControls.jsx]]
+      * [[FilterPriceControls.jsx]]
       * [[ModalFiltersContent.jsx]]
   * [ModalWishlist Component](../wiki/ModalWishlist)
     * [[ModalWishlist.jsx]]
