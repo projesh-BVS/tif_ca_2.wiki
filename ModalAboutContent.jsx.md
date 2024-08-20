@@ -4,12 +4,12 @@
 The `ModalAboutContent.jsx` file defines a React functional component called `ModalAboutContent`. This component is designed to display the content within a modal dialog, specifically an "About Us" section for a company. It includes company information such as the company name, logo, and address, and provides a button to close the modal.
 
 ## Dependencies
-- **React:** The primary library for building user interfaces in a declarative manner.
-- **Headless UI:** A set of completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
+- [**React:**](https://react.dev) The primary library for building user interfaces in a declarative manner.
+- [**HeadlessUI:**](https://headlessui.com/) A set of completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
   - `Dialog`: Used to create the modal dialog.
   - `Transition`: Used to handle the appearance and disappearance of the modal with smooth animations.
-- **@heroicons/react:** A set of free MIT-licensed high-quality SVG icons for you to use in your web projects. Specifically, the `BuildingOffice2Icon` is used in this component.
-- **next/image:** A built-in Next.js component for optimizing images. Used here to display the company logo with optimized loading and styling.
+- [**@heroicons/react:**](https://heroicons.com/) A set of free MIT-licensed high-quality SVG icons for you to use in your web projects. Specifically, the `BuildingOffice2Icon` is used in this component.
+- [**next/image:**](https://nextjs.org/) A built-in Next.js component for optimizing images. Used here to display the company logo with optimized loading and styling.
 
 ## Component: ModalAboutContent
 
