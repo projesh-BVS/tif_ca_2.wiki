@@ -16,7 +16,7 @@
   * [ModalAbout Component](../wiki/ModalAbout)
     * [[ModalAbout.jsx]]
     * SubComps
-      [[ModalAboutContent.jsx]]
+      * [[ModalAboutContent.jsx]]
   * [ModalFilters Component](../wiki/ModalFilters)
     * [[ModalFilters.jsx]]
     * SubComps
