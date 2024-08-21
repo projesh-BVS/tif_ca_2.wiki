@@ -4,7 +4,7 @@
 The `FilterPriceControls.jsx` file defines a React functional component called `FilterPriceControls`. This component is designed to allow users to filter products by setting a minimum and maximum price range using both input fields and range sliders. It provides visual feedback for the selected price range and supports callback functions to handle changes.
 
 ## Dependencies
-- [**React:**](https://react.dev/) The primary library for building user interfaces in a declarative manner. It utilizes hooks such as `useState`, `useEffect`, and `useRef` to manage component state and lifecycle events.
+- [**React:**](https://react.dev/) The primary library for building user interfaces in a declarative manner.
 
 ## Component: FilterPriceControls
 
