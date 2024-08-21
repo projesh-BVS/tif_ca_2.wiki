@@ -19,59 +19,57 @@ The project structure follows *NextJS 13* conventions.
 <details>
 <summary><h3><a href="../wiki/components">Components</a> <code>directory</code></h3></summary>
 
-* **CategorySlider** `directory`
-  * *CategorySlider.jsx* `file`
+* **[[CategorySlider]]** `directory`
+  * *[[CategorySlider.jsx]]* `file`
   * **SubComps** `directory`
-    * *CS_Card.jsx* `file`
+    * *[[CS_Card.jsx]]* `file`
 
 
 - **Common** `directory`
-  - *LoadingIndicator.jsx* `file`
+  - *[[LoadingIndicator.jsx]]* `file`
 
 
-* **ModalAbout** `directory`
-  * *ModalAbout.jsx* `file`
+* **[[ModalAbout]]** `directory`
+  * *[[ModalAbout.jsx]]* `file`
   * **SubComps** `directory`
-    * *ModalAboutContent.jsx* `file`
+    * *[[ModalAboutContent.jsx]]* `file`
 
 
-- **ModalFilters** `directory`
-  - *ModalFilters.jsx* `file`
+- **[[ModalFilters]]** `directory`
+  - *[[ModalFilters.jsx]]* `file`
   - **SubComps** `directory`
-    - *FilterOutletsRadioGroup.jsx* `file`
-    - *FilterPriceControls.jsx* `file`
-    - *ModalFiltersContent.jsx* `file`
+    - *[[FilterOutletsRadioGroup.jsx]]* `file`
+    - *[[FilterPriceControls.jsx]]* `file`
+    - *[[ModalFiltersContent.jsx]]* `file`
 
 
-* **ModalWishlist** `directory`
-  * *ModalWishlist.jsx* `file`
+* **[[ModalWishlist]]** `directory`
+  * *[[ModalWishlist.jsx]]* `file`
   * **SubComps** `directory`
-    * *ModalWishlistContent.jsx* `file`
-    * *WishlistItemCard.jsx* `file`
+    * *[[ModalWishlistContent.jsx]]* `file`
+    * *[[WishlistItemCard.jsx]]* `file`
 
 
 - **PageHeader** `directory`
   - *PageHeader.jsx* `file`
 
 
-* **PrimaryNav** `directory`
-  * *PrimaryNav.jsx* `file`
-  * **SubComps** `directory`
-    * *PN_SearchBar.jsx* `file`
+* **[[PrimaryNav]]** `directory`
+  * *[[PrimaryNav.jsx]]* `file`  
 
-- **ProductView** `directory`
+- **[[ProductView]]** `directory`
   - **ProductViewInfoCard** `directory`
-    - *ProductViewInfoCard.jsx* `file`
+    - *[[ProductViewInfoCard.jsx]]* `file`
   - **ProductViewModelCard** `directory`
-    - *ProductViewModelCard.jsx* `file`
+    - *[[ProductViewModelCard.jsx]]* `file`
   - **ProductViewNavBar** `directory`
-    - *ProductViewNavBar.jsx* `file`
+    - *[[ProductViewNavBar.jsx]]* `file`
 
 
-* **ProductGrid** `directory`
-  * *ProductGrid.jsx* `file`
+* **[[ProductGrid]]** `directory`
+  * *[[ProductGrid.jsx]]* `file`
   * **SubComps** `directory`
-    * *PG_Card.jsx* `file`
+    * *[[PG_Card.jsx]]* `file`
 ***
 </details>
 
