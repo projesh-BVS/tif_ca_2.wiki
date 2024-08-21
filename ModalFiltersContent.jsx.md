@@ -10,7 +10,7 @@ The `ModalFiltersContent.jsx` file defines a React functional component called `
   - `Transition`: Used to handle the appearance and disappearance of the modal with smooth animations.
 - [**Hero Icons:**](https://heroicons.com/) A set of free MIT-licensed high-quality SVG icons. Specifically, the `BuildingStorefrontIcon`, `CreditCardIcon`, and `FunnelIcon` are used in this component.
 - [**FilterOutletsRadioGroup:**](../wiki/FilterOutletsRadioGroup.jsx) A custom component used to render a group of radio buttons for selecting an outlet.
-- [**FilterPriceControls:**](../wiki/FilterPriceControls) A custom component used to render input fields and range sliders for selecting a price range.
+- [**FilterPriceControls:**](../wiki/FilterPriceControls.jsx) A custom component used to render input fields and range sliders for selecting a price range.
 
 ## Component: ModalFiltersContent
 
