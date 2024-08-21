@@ -4,8 +4,8 @@
 The `CategorySlider.jsx` file defines a React functional component called `CategorySlider`. This component is used to render a horizontal slider containing multiple category cards. Users can click on these cards to select a category, which triggers a callback function and updates the active category state.
 
 ## Dependencies
-- **React:** The primary library for building user interfaces in a declarative manner.
-- **[CS_Card](../wiki/CS_Card.jsx):** A custom component that renders each category button
+- [**React:**](https://react.dev/) The primary library for building user interfaces in a declarative manner.
+- [**CS_Card:**](../wiki/CS_Card.jsx) A custom component that renders each category button
 
 ## Component: CategorySlider
 
