@@ -8,7 +8,7 @@ The `ModalAbout.jsx` file defines a React functional component called `ModalAbou
 - [**HeadlessUI:**](https://headlessui.com/) A set of completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
   - `Dialog`: Used to create the modal dialog.
   - `Transition`: Used to handle the appearance and disappearance of the modal with smooth animations.
-- [**ModalAboutContent:**](../wiki/ModalAbout) A custom component that renders the content within the modal, taking in `companyInfo` and `callback_OnClose` as props.
+- [**ModalAboutContent:**](../wiki/ModalAboutContent.jsx) A custom component that renders the content within the modal, taking in `companyInfo` and `callback_OnClose` as props.
 
 ## Component: ModalAbout
 
