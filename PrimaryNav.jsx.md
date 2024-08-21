@@ -36,9 +36,9 @@ const companyInfo = {
   companyLogo: '/images/company-logo.png',
   companyName: 'My Company',
   categories: [
-    { name: 'Electronics' },
-    { name: 'Clothing' },
-    { name: 'Home Appliances' },
+    { Electronics : {} },
+    { Clothing: {} },
+    { Home Appliances: {} },
   ],
 };
 
