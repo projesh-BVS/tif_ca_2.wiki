@@ -26,10 +26,27 @@ The `ProductGrid` component accepts the following props:
 ```javascript
 import ProductGrid from './ProductGrid';
 
-const products = [
-  { productID: 'prod1', category: 'Electronics', outletIDs: 1, price: 499 },
-  { productID: 'prod2', category: 'Electronics', outletIDs: 1, price: 299 },
-  { productID: 'prod3', category: 'Clothing', outletIDs: 2, price: 99 },
+const products = [  
+  {
+    productID: 'prod1',
+    companyID: 'comp1',
+    productName: 'Sample Product 1',
+    poster: '/images/sample-product-1.jpg',
+    currency: 'USD',
+    price: 99.99,
+    glb: '/models/sample-product-1.glb',
+    usdz: '/models/sample-product-1.usdz',
+  },
+  {
+    productID: 'prod2',
+    companyID: 'comp1',
+    productName: 'Sample Product 2',
+    poster: '/images/sample-product-2.jpg',
+    currency: 'USD',
+    price: 99.99,
+    glb: '/models/sample-product-2.glb',
+    usdz: '/models/sample-product-2.usdz',
+  },
 ];
 
 const App = () => {
