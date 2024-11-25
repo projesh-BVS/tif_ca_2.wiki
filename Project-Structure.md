@@ -7,6 +7,8 @@ The project structure follows *NextJS 13* conventions.
 - *globals.css* `file`
 - *layout.js* `file`
 - *page.js* `file`
+- **[companyURL]** `slug`
+  - *page.js* `file`
 - **plugin** `directory`
   - ***[productSKU]*** `slug`
     - *page.js* `file`
