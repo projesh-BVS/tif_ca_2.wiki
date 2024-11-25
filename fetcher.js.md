@@ -16,7 +16,7 @@ The `fetcher.js` file provides utility functions for fetching data from various 
 <details>
 <summary><h3>company_baseURL</h3></summary>
 
-- **URL:** `https://0zwhtezm4f.execute-api.ap-south-1.amazonaws.com/TryItFirst/company?companyID=`
+- **URL:** `https://0zwhtezm4f.execute-api.ap-south-1.amazonaws.com/TryItFirst/company`
 - **Description:** Base URL for fetching company data.
 ***
 </details>
@@ -80,6 +80,28 @@ Fetches data for a specified company based on the company ID.
 import { fetcher_Company } from './fetcher';
 
 const companyData = await fetcher_Company('companyABC');
+console.log(companyData);
+```
+***
+</details>
+
+<details>
+<summary><h3>fetcher_CompanyURL</h3></summary>
+
+**Purpose:**  
+Fetches data for a specified company based on the company URL.
+
+**Parameters:**
+- `companyURL` (string): The URL of the company whose data is to be fetched.
+
+**Returns:**  
+(object): Returns the data for the specified company.
+
+**Example Usage:**
+```javascript
+import { fetcher_CompanyURL } from './fetcher';
+
+const companyData = await fetcher_CompanyURL('companyABC');
 console.log(companyData);
 ```
 ***
