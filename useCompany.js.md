@@ -10,10 +10,11 @@ The `useCompany.js` file defines a custom React hook called `useCompany`. This h
 ## Hook: useCompany
 
 ### Purpose
-The `useCompany` hook is designed to fetch company data based on a given company ID and manage the state of this data, including loading and error states.
+The `useCompany` hook is designed to fetch company data based on a given company ID or URL and manage the state of this data, including loading and error states.
 
 ### Parameters
-- `id` (string): The ID of the company whose data is to be fetched.
+- `id` (string): The ID / URL of the company whose data is to be fetched.
+- `isURL` (bool): Flag to read `id` as company ID or URL (Defaults to _false_)
 
 ### Returns
 An object containing the following properties:
@@ -26,7 +27,7 @@ An object containing the following properties:
 import useCompany from './useCompany';
 
 const CompanyComponent = ({ companyId }) => {
-  const { company, isCompanyLoading, isCompanyError } = useCompany(companyId);
+  const { company, isCompanyLoading, isCompanyError } = useCompany(companyId, false);
 
   if (isCompanyLoading) return <div>Loading...</div>;
   if (isCompanyError) return <div>Error loading company data</div>;
