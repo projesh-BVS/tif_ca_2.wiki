@@ -4,8 +4,8 @@ The project structure follows *NextJS 13* conventions.
 <summary><h3>app <code>directory</code></h3></summary>
 
 - *favicon.ico* `file`
-- *[[globals.css]]* `file`
-- *[[layout.js]]* `file`
+- *globals.css* `file`
+- *layout.js* `file`
 - *page.js* `file`
 - **[companyURL]** `slug`
   - *page.js* `file`
